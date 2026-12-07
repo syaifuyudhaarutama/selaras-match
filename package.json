@@ -1,0 +1,13 @@
+{
+  "name": "selaras-match",
+  "version": "1.0.0",
+  "description": "Game puzzle hati online berdua untuk mengukur kecocokan pandangan dan memicu obrolan bermakna.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
