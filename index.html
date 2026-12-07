@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selaras | Puzzle Hati & Tes Kecocokan Online Berdua</title>
+  <meta name="description" content="Mainkan puzzle hati kecocokan berdua secara online. Jawab pernyataan yang sama, kumpulkan keping hati, dan lihat seberapa selaras isi kepala kalian.">
+  <meta name="theme-color" content="#7C1D3A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Kalam:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./" class="brand-link" id="nav-home-link" aria-label="Selaras beranda">
+        <svg class="brand-mark" width="34" height="32" viewBox="0 0 34 32" aria-hidden="true">
+          <path d="M17 29.5 C16.2 28.9 3.5 19.8 3.5 10.6 C3.5 5.8 7.3 2.5 11.7 2.5 C14.4 2.5 16.2 4 17 5.8 C17.8 4 19.6 2.5 22.3 2.5 C26.7 2.5 30.5 5.8 30.5 10.6 C30.5 19.8 17.8 28.9 17 29.5 Z" fill="none" stroke="currentColor" stroke-width="2.2"/>
+          <path d="M17 6.5 C15 11 19 15 17 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Selaras</span>
+          <span class="brand-sub">Tes Kecocokan Berdua</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navigasi utama">
+        <button type="button" class="nav-btn" data-nav="how">Cara Main</button>
+        <button type="button" class="nav-btn" data-nav="join">Gabung Kode</button>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Ganti ke mode malam">
+          <svg class="theme-icon theme-icon--moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="theme-icon theme-icon--sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <span class="theme-label">Malam</span>
+        </button>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Buka menu navigasi">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <nav class="mobile-drawer-nav" aria-label="Menu seluler">
+        <button type="button" class="drawer-link" data-nav="home">Beranda</button>
+        <button type="button" class="drawer-link" data-nav="how">Cara Bermain</button>
+        <button type="button" class="drawer-link" data-nav="create">Buat Room Baru</button>
+        <button type="button" class="drawer-link" data-nav="join">Masukkan Kode Pasangan</button>
+        <button type="button" class="drawer-link" id="mobile-theme-toggle">Ganti ke Mode Malam</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-shell" tabindex="-1">
+    <div id="app-root" class="app-root">
+      <section class="state-card" aria-busy="true">
+        <p class="state-title">Memuat ruang permainan...</p>
+        <p class="state-desc">Menyiapkan daftar pernyataan dan status koneksi.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-note">Selaras: Ruang tes kecocokan dan deep talk berdua secara online.</p>
+      <nav class="footer-nav" aria-label="Tautan kaki halaman">
+        <button type="button" class="footer-link" data-nav="home">Beranda</button>
+        <button type="button" class="footer-link" data-nav="how">Cara Main</button>
+        <button type="button" class="footer-link" data-nav="create">Buat Room</button>
+        <button type="button" class="footer-link" data-nav="join">Gabung Kode</button>
+      </nav>
+    </div>
+  </footer>
+
+  <div id="live-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <div id="toast-region" class="toast-region" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
